@@ -6,7 +6,9 @@
 
 ## ⬇️ ดาวน์โหลด
 
-### [คลิกเพื่อดาวน์โหลด ScoreBotSetup.exe](https://github.com/pawarit-net/score-bot-download/raw/main/ScoreBotSetup.exe)
+### 👉 หน้าดาวน์โหลด: https://pawarit-net.github.io/score-bot-download/
+
+หรือ [ดาวน์โหลด ScoreBotSetup.exe ตัวล่าสุดโดยตรง](https://github.com/pawarit-net/score-bot-download/releases/latest/download/ScoreBotSetup.exe) · [ทุกเวอร์ชัน](https://github.com/pawarit-net/score-bot-download/releases)
 
 (ใช้กับ Windows 10 / 11 · ขนาดประมาณ 25 MB)
 
